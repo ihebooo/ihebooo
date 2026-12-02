@@ -27,19 +27,19 @@ Small tools for Linux and PostgreSQL servers, each one tested in CI on every pus
 
 | Tool | What it does | Release |
 |---|---|---|
-| **[pg-health-report](https://github.com/ihebooo/pg-health-report)** | One read-only script: PostgreSQL health report (cache, connections, bloat, vacuum, indexes, slow queries, replication) with OK / WARN / CRIT, Markdown or HTML | [v0.1.0](https://github.com/ihebooo/pg-health-report/releases/tag/v0.1.0) |
-| **[linux-db-tuning-check](https://github.com/ihebooo/linux-db-tuning-check)** | Is this Linux host tuned for a database? Kernel/OS checks with the fix for each, plus suggested `postgresql.conf` values | [v0.1.0](https://github.com/ihebooo/linux-db-tuning-check/releases/tag/v0.1.0) |
+| **[pg-health-report](https://github.com/ihebooo/pg-health-report)** | One read-only script: PostgreSQL health report (cache, connections, bloat, vacuum, indexes, slow queries, replication) with OK / WARN / CRIT, Markdown, HTML or JSON | [v0.2.0](https://github.com/ihebooo/pg-health-report/releases/tag/v0.2.0) |
+| **[linux-db-tuning-check](https://github.com/ihebooo/linux-db-tuning-check)** | Is this Linux host tuned for a database? Kernel/OS checks with the fix for each, plus suggested `postgresql.conf` values | [v0.2.0](https://github.com/ihebooo/linux-db-tuning-check/releases/tag/v0.2.0) |
 | **[monitoring-in-a-box](https://github.com/ihebooo/monitoring-in-a-box)** | Prometheus, Alertmanager, exporters and Grafana in one Docker Compose file, with PostgreSQL and certificate alerts and a 10-minute guide | [v0.1.0](https://github.com/ihebooo/monitoring-in-a-box/releases/tag/v0.1.0) |
-| **[zabbix-templates](https://github.com/ihebooo/zabbix-templates)** | Zabbix 7.0 templates for TLS certificate expiry and PostgreSQL replication, tested on a real Zabbix server in CI | — |
-| **[ansible-role-unbound-cache](https://github.com/ihebooo/ansible-role-unbound-cache)** | Ansible role: a local DNS cache so busy servers stop flooding the central DNS, Molecule-tested on 3 distributions | — |
+| **[zabbix-templates](https://github.com/ihebooo/zabbix-templates)** | Zabbix 7.0 templates for TLS certificate expiry and PostgreSQL replication, tested on a real Zabbix server in CI | [v0.1.0](https://github.com/ihebooo/zabbix-templates/releases/tag/v0.1.0) |
+| **[ansible-role-unbound-cache](https://github.com/ihebooo/ansible-role-unbound-cache)** | Ansible role: a local DNS cache so busy servers stop flooding the central DNS, Molecule-tested on 3 distributions | [v0.1.0](https://github.com/ihebooo/ansible-role-unbound-cache/releases/tag/v0.1.0) |
 | **[linux-ops-runbooks](https://github.com/ihebooo/linux-ops-runbooks)** | 13 runbooks from real operations, Bash checks, and a PostgreSQL primary/standby lab with failover tested in CI | [v0.1.0](https://github.com/ihebooo/linux-ops-runbooks/releases/tag/v0.1.0) |
 
 **Next:** `ansible-rhel-baseline` (provision and harden a RHEL-compatible server) · `rhcsa-notes` (my RHCSA preparation)
 
 ---
 
-## 📫 Reach me
+## 📫 Contact
 
-Open an issue on any repo, or connect with me on LinkedIn.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Iheb%20Mahmoudi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ihab-mahmoudi/)
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ihebooo&show_icons=true&hide_border=true)
+Questions or ideas about a tool? Open an issue on its repo.
