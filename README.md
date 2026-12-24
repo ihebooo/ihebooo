@@ -23,7 +23,7 @@
 
 ## 🧰 Tools I built
 
-Small tools for Linux and PostgreSQL servers, each one tested in CI on every push. The checks never change anything on your servers.
+Small tools for Linux and PostgreSQL servers, plus my RHCSA study notes, all checked in CI on every push. The check scripts never change anything on your servers.
 
 | Tool | What it does | Release |
 |---|---|---|
@@ -32,9 +32,11 @@ Small tools for Linux and PostgreSQL servers, each one tested in CI on every pus
 | **[monitoring-in-a-box](https://github.com/ihebooo/monitoring-in-a-box)** | Prometheus, Alertmanager, exporters and Grafana in one Docker Compose file, with PostgreSQL and certificate alerts and a 10-minute guide | [v0.1.0](https://github.com/ihebooo/monitoring-in-a-box/releases/tag/v0.1.0) |
 | **[zabbix-templates](https://github.com/ihebooo/zabbix-templates)** | Zabbix 7.0 templates for TLS certificate expiry and PostgreSQL replication, tested on a real Zabbix server in CI | [v0.1.0](https://github.com/ihebooo/zabbix-templates/releases/tag/v0.1.0) |
 | **[ansible-role-unbound-cache](https://github.com/ihebooo/ansible-role-unbound-cache)** | Ansible role: a local DNS cache so busy servers stop flooding the central DNS, Molecule-tested on 3 distributions | [v0.1.0](https://github.com/ihebooo/ansible-role-unbound-cache/releases/tag/v0.1.0) |
+| **[ansible-rhel-baseline](https://github.com/ihebooo/ansible-rhel-baseline)** | Ansible role: a hardened baseline for a new RHEL-compatible server (SSH keys only, admin users, sudo, firewalld, chrony, auditd), Molecule-tested on Rocky Linux 9 and AlmaLinux 9 | [v0.1.0](https://github.com/ihebooo/ansible-rhel-baseline/releases/tag/v0.1.0) |
 | **[linux-ops-runbooks](https://github.com/ihebooo/linux-ops-runbooks)** | 13 runbooks from real operations, Bash checks, and a PostgreSQL primary/standby lab with failover tested in CI | [v0.1.0](https://github.com/ihebooo/linux-ops-runbooks/releases/tag/v0.1.0) |
+| **[rhcsa-notes](https://github.com/ihebooo/rhcsa-notes)** | My RHCSA (EX200, RHEL 9) preparation: commands and exercises with solutions per exam objective, and a 15-task practice exam with a script that checks the answers | notes |
 
-**Next:** `ansible-rhel-baseline` (provision and harden a RHEL-compatible server) · `rhcsa-notes` (my RHCSA preparation)
+**Next:** the last two objectives in `rhcsa-notes`: essential tools and simple shell scripts
 
 ---
 
